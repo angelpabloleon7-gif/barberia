@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Gio`s Barber</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2eee7;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #292929;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .contenedor {
+            width: 90%;
+            margin: 30px auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .servicio {
+            background-color: white;
+            width: 250px;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .servicio img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .servicio h2 {
+            color: #333;
+        }
+
+        .servicio p {
+            color: #666;
+        }
+
+        .volver {
+            display: block;
+            width: 120px;
+            margin: 20px auto;
+            padding: 10px;
+            background-color: #292929;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #292929;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+<link href="css/tema.css" rel="stylesheet" />
+    </head>
+
+<body>
+
+    <header>
+        <h1>Gio`s Barber</h1>
+        <p>Nuestros servicios:</p>
+    </header>
+
+    <div class="contenedor">
+
+        <div class="servicio">
+            <img src="cor1.jpeg" alt="Corte clásico">
+            <h2>Corte clásico</h2>
+            <p>Un estilo tradicional y elegante para cualquier ocasión.</p>
+        </div>
+
+        <div class="servicio">
+            <img src="cor2.jpeg" alt="Taper fade">
+            <h2>Taper Fade</h2>
+            <p>Degradado suave en los laterales y la parte trasera.</p>
+        </div>
+
+        <div class="servicio">
+            <img src="cor3.jpeg" alt="Low fade">
+            <h2>Low Fade</h2>
+            <p>Degradado bajo que ofrece un estilo limpio y moderno.</p>
+        </div>
+
+        <div class="servicio">
+            <img src="cor4.jpeg" alt="Mid fade">
+            <h2>Mid Fade</h2>
+            <p>Degradado medio para conseguir un estilo moderno.</p>
+        </div>
+
+    </div>
+
+    <a href="citas.html" class="volver">Regresar</a>
+
+    <footer>
+        <p>GioBarbers - Tu estilo, nuestra pasión</p>
+    </footer>
+
+</body>
+</html>
